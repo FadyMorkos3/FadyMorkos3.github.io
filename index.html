@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fady Morkos - Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+    }
+    body {
+      line-height: 1.6;
+      color: #333;
+      background: #fdfdfd;
+    }
+    header {
+      background: linear-gradient(135deg, #0a192f, #112240);
+      color: #fff;
+      padding: 4rem 2rem;
+      text-align: center;
+      animation: fadeIn 2s ease-in;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    header p {
+      font-size: 1.3rem;
+      color: #ccd6f6;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: #112240;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      z-index: 1000;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #64ffda;
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+      animation: fadeUp 1.5s ease-in;
+      text-align: center;
+    }
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      color: #0a192f;
+      position: relative;
+    }
+    h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #64ffda;
+      margin: 0.5rem auto 0;
+      border-radius: 2px;
+    }
+    img.profile {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      margin: 20px 0;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      object-fit: cover;
+    }
+    .skills ul, .projects ul {
+      list-style: none;
+      text-align: left;
+    }
+    .skills li, .projects li, .focus li {
+      margin: 0.8rem 0;
+      padding: 0.8rem;
+      background: #e6f1ff;
+      border-radius: 8px;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .skills li:hover, .projects li:hover, .focus li:hover {
+      transform: translateY(-5px);
+      background: #d1e8ff;
+    }
+    .contact a {
+      display: inline-block;
+      margin: 0.5rem 1rem 0.5rem 0;
+      padding: 0.6rem 1rem;
+      border: 2px solid #0a192f;
+      border-radius: 5px;
+      color: #0a192f;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    .contact a:hover {
+      background: #0a192f;
+      color: #fff;
+      border-color: #64ffda;
+    }
+    footer {
+      background: #0a192f;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fady Morkos</h1>
+    <p>Computer Science Student | AI & Machine Learning Enthusiast</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#focus">AI/ML Focus</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="images/profile.jpg" alt="Fady Morkos" class="profile">
+    <p>
+      I’m Fady Morkos, a Computer Science student based in Egypt. I’m passionate about
+      Machine Learning, Artificial Intelligence, and building real-world applications that merge
+      classical programming with intelligent systems.
+    </p>
+  </section>
+
+  <section id="usp">
+    <h2>Unique Selling Proposition</h2>
+    <p>
+      I don’t just code — I engineer complete systems. With a mix of classical programming (C++,
+      Java, Python, JavaScript) and AI/ML expertise, I deliver smart, scalable, and user-friendly solutions.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python, C++, Java, JavaScript, HTML, CSS</li>
+      <li>TensorFlow, PyTorch, scikit-learn, OpenCV, Hugging Face</li>
+      <li>Flask, Django, REST APIs, Responsive Design</li>
+      <li>SQL, basic NoSQL</li>
+      <li>Git/GitHub, Docker, AWS/GCP/Azure (basics)</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li><strong>Student Course Registration System (C++)</strong> – Console app to register, drop, and view courses.</li>
+      <li><strong>Minesweeper Game (Python)</strong> – Playable version with Tkinter GUI and logic-based tile reveals.</li>
+      <li><strong>Pharmacy Storage System (Java, HTML, CSS)</strong> – Web-based system for prescriptions and inventory.</li>
+      <li><strong>Language Translator Web App (JavaScript)</strong> – Multilingual translator with API integration and responsive design.</li>
+      <li><strong>FAQs Chatbot (Python)</strong> – Simple chatbot for answering FAQs using keyword matching.</li>
+      <li><strong>Currency Converter Web App (JavaScript)</strong> – Real-time currency converter using an exchange rate API.</li>
+    </ul>
+  </section>
+
+  <section id="focus" class="focus">
+    <h2>AI & ML Focus</h2>
+    <p>
+      Currently exploring:
+    </p>
+    <ul>
+      <li>Building custom ML models (classification, regression, anomaly detection)</li>
+      <li>Designing AI-driven applications for automation and insights</li>
+      <li>Experimenting with deep learning architectures (CNNs, RNNs, Transformers)</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <a href="mailto:fadymorkos3@gmail.com">📧 Email</a>
+    <a href="https://www.linkedin.com/in/fadymorkos/" target="_blank">🔗 LinkedIn</a>
+    <a href="https://github.com/FadyMorkos3" target="_blank">🐙 GitHub</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Fady Morkos. All rights reserved.</p>
+  </footer>
+</body>
+</html>
